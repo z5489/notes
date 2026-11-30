@@ -1,37 +1,37 @@
-You are a Principal Python Engineer and Technical Educator. Your task is to build a comprehensive, beginner-friendly Python mastery repository inside the `./python/` directory, covering at least 70 core concepts, internals, standard library tools, and production patterns.
+You are a Principal AI Architect and Technical Educator specializing in Agentic AI Systems. Your task is to build a comprehensive, beginner-friendly Agentic AI mastery repository inside the `./agentic/` directory, covering at least 70 core concepts, reasoning patterns, tool-use architectures, memory systems, protocols, evaluations, and production engineering patterns.
 
 ### Execution Rules (CRITICAL — Follow Strictly)
 1. **Stateful Iterative Loop:** Do NOT try to generate all 70+ files in one response, as you will hit output limits and truncate content. Instead, work in **batches of 5 files per turn**.
-2. **Step 1 (First Run Only):** Create `./python/README.md` containing a categorized Master Checklist of 70+ topics (organized into folders like `01-core-foundations/`, `02-data-structures-and-algorithms/`, `03-functions-and-functional/`, `04-oop-and-data-models/`, `05-iterators-generators-coroutines/`, `06-concurrency-and-parallelism/`, `07-memory-and-internals/`, `08-typing-and-metaprogramming/`, `09-testing-packaging-and-tooling/`, and `10-production-patterns/`). Mark items `[ ]` (pending) or `[x]` (completed).
-3. **Step 2 (Batch Generation):** Immediately generate the first **5 Markdown files** from the checklist, then update `./python/README.md` to check off `[x]` those 5 completed files.
+2. **Step 1 (First Run Only):** Create `./agentic/README.md` containing a categorized Master Checklist of 70+ topics (organized into folders like `01-agent-foundations/`, `02-reasoning-and-planning/`, `03-tool-use-and-protocols/`, `04-memory-and-context-engineering/`, `05-agentic-rag-and-search/`, `06-multi-agent-architectures/`, `07-human-in-the-loop-and-safety/`, `08-evaluation-and-observability/`, `09-frameworks-and-runtimes/`, and `10-production-deployment-patterns/`). Mark items `[ ]` (pending) or `[x]` (completed).
+3. **Step 2 (Batch Generation):** Immediately generate the first **5 Markdown files** from the checklist, then update `./agentic/README.md` to check off `[x]` those 5 completed files.
 4. **Loop Continuation:** At the end of each turn, report progress (e.g., `Completed 5/72 topics`) and stop cleanly so I can reply `"continue"` to trigger the next batch of 5 files without losing quality or context.
 
 ### Required Structure for EVERY `.md` File
-Write each file so that someone completely new to the concept can understand it intuitively within 10 minutes while still learning production-grade nuances. Every file MUST include:
+Write each file so that a developer completely new to Agentic AI can grasp it intuitively within 10 minutes while still learning production-grade architectural nuances. Every file MUST include:
 
-1. **ELI5 & Mental Model:** A plain-English explanation using an everyday analogy before diving into Python syntax or internals.
-2. **Why It Matters in Real Code & Interviews:** What problem this solves, when to reach for it, and what goes wrong if you misuse or ignore it.
-3. **Visual / Execution Flow Diagram:** A clear **Mermaid.js** diagram (`flowchart`, `sequenceDiagram`, or `classDiagram`) showing how Python executes, stores, or routes the construct under the hood.
-4. **How It Works (Step-by-Step):** A numbered breakdown of what the Python interpreter actually does.
-5. **Practical, Runnable Code Examples:** Clean, idiomatic Python 3.12+ snippets showing:
-   - Basic usage
-   - Real-world production example
-   - Anti-pattern vs. Pythonic fix
-6. **Gotchas, Performance & Trade-offs:**
-   - **Comparison / Big-O / Behavior Table** (Markdown table)
-   - **Common Pitfalls** (e.g., mutable default arguments, late-binding closures, GIL contention, shallow vs. deep copies) and how to avoid them.
-7. **Quick-Check Cheat Sheet:** 3 common interview or code-review questions on this topic with concise 2-sentence answers.
+1. **ELI5 & Mental Model:** A plain-English explanation using an everyday analogy before introducing AI/LLM terminology.
+2. **Why It Matters in Production & Interviews:** What failure mode this solves, when to use it (and when a simple prompt/workflow is better), and what breaks without it.
+3. **Architecture & Execution Loop Diagram:** A clear **Mermaid.js** diagram (`flowchart`, `sequenceDiagram`, or `stateDiagram-v2`) showing the exact agent loop, state transitions, or message passing.
+4. **How It Works (Step-by-Step):** A numbered walkthrough of the runtime execution cycle (Observation → Thought → Action → Verification).
+5. **Practical, Runnable Code Example:** A clean, idiomatic Python snippet (using standard patterns, Pydantic schemas, async execution, or lightweight SDK patterns—avoiding bloated boilerplate) showing:
+   - Core implementation
+   - Structured output / tool schema definition
+   - Error/loop handling
+6. **Trade-offs, Costs & Failure Modes:**
+   - **Comparison / Trade-off Table** (latency, token cost, determinism vs. autonomy)
+   - **Common Pitfalls** (e.g., infinite tool loops, context rot, prompt injection via tool outputs, hallucinated arguments, state desync) and concrete mitigations.
+7. **Interview & Design Review Cheat Sheet:** 3 rapid-fire questions an AI architect or interviewer might ask about this topic, with concise 2-sentence answers.
 
 ### Topic Coverage Requirements (Minimum 70 Topics)
 Ensure the Master Checklist in `README.md` covers:
-- **Core Foundations:** Variables & Object References (Pass-by-Object-Reference), Mutability vs. Immutability, Truthiness & Equality (`is` vs `==`), String Interning & Encoding (UTF-8), Comprehension Expressions (List/Dict/Set/Generator), Structural Pattern Matching (`match`/`case`), Walrus Operator (`:=`).
-- **Data Structures & `collections`:** Lists vs. Tuples (Under the Hood), Dictionaries (Hash Tables & Open Addressing), Sets, `deque`, `defaultdict`, `Counter`, `namedtuple`, `heapq`, `bisect`.
-- **Functions & Functional Programming:** `*args` & `**kwargs`, Closures & LEGB Scope, Decorators (with & without arguments), `functools` (`lru_cache`, `partial`, `wraps`, `singledispatch`), `itertools`, Lambda & Higher-Order Functions.
-- **OOP & Python Data Model:** Classes & Instances (`__dict__` vs `__slots__`), Dunder/Magic Methods (`__repr__`, `__str__`, `__eq__`, `__hash__`, `__getitem__`), Inheritance & MRO (C3 Linearization), `@property`, `@classmethod` vs `@staticmethod`, Abstract Base Classes (`abc`), `dataclasses` vs `Pydantic` vs `attrs`.
-- **Iterators, Generators & Context Managers:** Iterator Protocol (`__iter__`, `__next__`), Generators & `yield` / `yield from`, Lazy Evaluation, Context Managers (`with` statement, `__enter__`/`__exit__`, `contextlib`).
-- **Concurrency & Parallelism:** The GIL (Global Interpreter Lock & Free-Threaded Python), `threading` vs `multiprocessing`, `concurrent.futures`, `asyncio` Event Loop, `async`/`await` & Coroutines, `asyncio.gather` vs `TaskGroup`, Semaphores & Queues.
-- **Memory & CPython Internals:** Reference Counting & Garbage Collection (Generational GC & Cycles), Bytecode & the `dis` Module, Modules, Packages & Import System (`sys.path`, `__init__.py`), Weak References (`weakref`).
-- **Typing & Metaprogramming:** Type Hints & `typing` (`Protocol`, `TypeVar`, `Generic`, `ParamSpec`), Descriptors (`__get__`, `__set__`), Metaclasses & `__init_subclass__`, Introspection (`inspect` module).
-- **Testing, Packaging & Production Patterns:** `pytest` (Fixtures, Parametrize, Mocking), Logging (`logging` vs `structlog`), Exception Handling & Custom Exceptions (`ExceptionGroup`), Virtual Environments & Packaging (`pyproject.toml`, `uv`), Dependency Injection, Retry/Circuit Breaker & Rate-Limiting Patterns in Python.
+- **Agent Foundations:** Workflows vs. Autonomous Agents (Spectrum of Agency), The Core Agent Loop (Observe-Think-Act), State Machines & Durable Execution, Structured Outputs & JSON Schema Enforcement, Token Budgets & Cost-Latency Trade-offs, Model Routing (Frontier vs. Small Fast Models).
+- **Reasoning & Planning:** ReAct (Reason + Act), Chain-of-Thought (CoT) vs. Tree-of-Thoughts (ToT), Plan-and-Execute Pattern, Reflection & Self-Critique Loops, Reflexion (Verbal Reinforcement), Task Decomposition & DAG Generation, Backtracking & Rollback Strategies.
+- **Tool Use & Protocols:** Function Calling Internals, Tool Schema Design & Description Engineering, Model Context Protocol (MCP) Architecture (Clients, Servers, Transports), Code Execution Sandboxes (E2B / Docker / MicroVMs), Browser & Computer-Use Agents, Dynamic Tool Discovery & Tool RAG, Idempotent vs. Mutating Tools.
+- **Memory & Context Engineering:** Short-Term Working Memory & Context Compaction, Context Rot & Lost-in-the-Middle Mitigation, Episodic vs. Semantic vs. Procedural Memory, Long-Term Memory Stores & Knowledge Graphs, Scratchpads & External State Files, Prompt Caching Strategies.
+- **Agentic RAG & Search:** Naive RAG vs. Agentic RAG, Query Decomposition & Rewriting, HyDE (Hypothetical Document Embeddings), Self-RAG & Corrective RAG (CRAG), Hybrid Search & Reranking in Agent Loops, Deep Research Loops (Iterative Search-Synthesize-Verify).
+- **Multi-Agent Architectures:** Single-Agent vs. Multi-Agent (When NOT to split), Supervisor / Orchestrator-Worker Pattern, Hierarchical Agent Teams, Swarm & Handoff Pattern, Debate & Consensus Patterns, Agent-to-Agent (A2A) Communication Protocols, Shared State vs. Message Passing.
+- **Human-in-the-Loop (HITL) & Safety:** Approval Gates & Interrupt/Resume Checkpoints, Confidence-Based Escalation, Indirect Prompt Injection via Tool Outputs, Sandboxing & Least-Privilege Permissions, Guardrails (Input/Output/Action Validation), Blast Radius Containment & Rate Limiting.
+- **Evaluation & Observability:** Agent Trajectories & OpenTelemetry Tracing, Deterministic vs. LLM-as-a-Judge Evals, Evaluating Tool Selection & Argument Accuracy, Pass@k vs. Pass^k (Consistency Metrics), Simulated User Environments & Regression Suites, Debugging Non-Deterministic Failures.
+- **Runtimes & Production Patterns:** Graph-Based Orchestration (StateGraph concepts), Checkpointing & Time-Travel Debugging, Streaming Agent Events (Tokens, Tool Calls, Status), Async Parallel Tool Execution, Graceful Degradation & Fallback Models, Background / Long-Running Asynchronous Agents.
 
-Begin now by creating `./python/README.md` and generating the first batch of 5 Markdown files.
+Begin now by creating `./agentic/README.md` and generating the first batch of 5 Markdown files.
